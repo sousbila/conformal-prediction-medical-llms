@@ -1,0 +1,15 @@
+# Analysis of the saved results (no GPU needed)
+numpy
+pandas
+matplotlib
+datasets
+torch
+crepes>=0.9,<0.10
+scikit-learn  # used by crepes, which does not install it
+jupyter
+
+# Only to run the models again (GPU needed)
+transformers
+accelerate
+bitsandbytes
+jinja2

@@ -1,0 +1,26 @@
+4183 questions, 1000 random splits, LAC score.
+- Llama-3-8B 8bit: accuracy 52.3%, mean confidence 87.9%, ECE 0.355, coverage 95.1%, mean size 3.13, letter mass 99.8%.
+- Llama-3-8B 4bit: accuracy 51.5%, mean confidence 87.3%, ECE 0.358, coverage 95.1%, mean size 3.14, letter mass 99.3%.
+- Qwen-2.5-7B 8bit: accuracy 55.5%, mean confidence 94.7%, ECE 0.392, coverage 95.0%, mean size 3.01, letter mass 100.0%.
+- Qwen-2.5-7B 4bit: accuracy 54.6%, mean confidence 92.9%, ECE 0.384, coverage 95.0%, mean size 3.05, letter mass 100.0%.
+- Mistral-7B 8bit: accuracy 41.0%, mean confidence 98.0%, ECE 0.571, coverage 95.1%, mean size 3.62, letter mass 68.2%.
+- Mistral-7B 4bit: accuracy 41.3%, mean confidence 97.6%, ECE 0.563, coverage 95.1%, mean size 3.61, letter mass 65.7%.
+- Llama-3-8B 8bit plain prompt: accuracy 59.1%, mean confidence 84.3%, ECE 0.252, coverage 95.1%, mean size 2.82, letter mass 100.0%.
+- Qwen-2.5-7B 8bit plain prompt: accuracy 56.0%, mean confidence 78.5%, ECE 0.226, coverage 95.0%, mean size 3.03, letter mass 89.5%.
+- Mistral-7B 8bit plain prompt: accuracy 45.0%, mean confidence 93.6%, ECE 0.485, coverage 95.0%, mean size 3.49, letter mass 97.9%.
+Main question, set size at 95% coverage (8-bit, chat prompt):
+- Llama-3-8B minus Qwen-2.5-7B: +0.113 [+0.050, +0.187], clear difference.
+- Llama-3-8B minus Mistral-7B: -0.486 [-0.549, -0.437], clear difference.
+- Qwen-2.5-7B minus Mistral-7B: -0.600 [-0.675, -0.548], clear difference.
+Second question, 8-bit threshold used in 4-bit:
+- Llama-3-8B: coverage 95.9% instead of 95.1%, loss -0.84 points [-1.29, -0.31]: no important loss.
+- Qwen-2.5-7B: coverage 98.0% instead of 95.0%, loss -2.97 points [-3.37, -2.56]: no important loss.
+- Mistral-7B: coverage 96.6% instead of 95.1%, loss -1.47 points [-1.86, -1.08]: no important loss.
+Same model, other version:
+- Llama-3-8B: 4bit minus 8bit: no clear difference.
+- Llama-3-8B: plain minus chat prompt (8bit): accuracy +0.068, ECE -0.103, set size -0.315.
+- Qwen-2.5-7B: 4bit minus 8bit: accuracy -0.010.
+- Qwen-2.5-7B: plain minus chat prompt (8bit): ECE -0.166.
+- Mistral-7B: 4bit minus 8bit: no clear difference.
+- Mistral-7B: plain minus chat prompt (8bit): accuracy +0.040, ECE -0.085, set size -0.124.
+- MISSING RUNS: Llama-3-8B 16bit, Qwen-2.5-7B 16bit, Mistral-7B 16bit

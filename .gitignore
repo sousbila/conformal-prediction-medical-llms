@@ -1,0 +1,18 @@
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets
+.env
+*.token
+
+# Folders and archives written by the notebook
+cp_medmcqa_results/
+cp_medmcqa_results_quick/
+*.zip
+
+# System files
+.DS_Store
+Thumbs.db
