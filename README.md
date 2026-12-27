@@ -62,3 +62,5 @@ Notebook: [notebooks/full_run_T4.ipynb](notebooks/full_run_T4.ipynb). The models
 ## Note
 
 An earlier version had a rounding error in how the sets were built. It is fixed and covered by a test: see section 7 of the notebook.
+
+License: [MIT](LICENSE). The dataset and the models have their own licenses.
